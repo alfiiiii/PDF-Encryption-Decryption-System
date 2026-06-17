@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>PDF Encryption/Decryption</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <h1>PDF Encryption / Decryption Service</h1>
+    <form action="/" method="post" enctype="multipart/form-data">
+        <input type="file" name="file" required>
+        <input type="password" name="password" placeholder="Enter password" required>
+        <select name="operation" required>
+            <option value="Encrypt">Encrypt</option>
+            <option value="Decrypt">Decrypt</option>
+        </select>
+        <button type="submit">Submit</button>
+    </form>
+</body>
+</html>
